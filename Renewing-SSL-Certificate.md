@@ -1,0 +1,1 @@
+`docker run -it --rm -v /home/alejandro/www/neuroscout/nginx/certs/:/etc/letsencrypt -v /home/alejandro/www/neuroscout/nginx/certs-data/:/data/letsencrypt deliverous/certbot certonly --webroot --webroot-path=/data/letsencrypt -d neuroscout.org -d alpha.neuroscout.org -d www.neuroscout.org`
